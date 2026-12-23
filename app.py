@@ -14,8 +14,6 @@ st.subheader("Reliance Industries Stock Market Analysis")
 # Load dataset
 df = pd.read_csv("financial_data.csv")
 df.columns = df.columns.str.strip().str.lower().str.replace(" ","_")
-st.write("Available columns:",df.columns.tolist())
-st.stop()
 
 df["date"] = pd.to_datetime(df["date"])
 df = df.sort_values("date")
